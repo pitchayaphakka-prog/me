@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Resume - นางสาวพิชญาภัค การสนธิ</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Prompt -->
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+* {
+    font-family: 'Prompt', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+body {
+    background: #fff5f8;
+    color: #59434d;
+}
+
+/* Sidebar */
+.sidebar {
+    background: linear-gradient(160deg, #f2b7cc, #d9779d);
+    min-height: 100vh;
+    color: white;
+    padding: 35px 25px;
+}
+
+.profile-img {
+    width: 145px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 20px #b75b8050;
+}
+
+.sidebar .nav-link {
+    color: white;
+    padding: 12px 15px;
+    border-radius: 12px;
+    margin: 5px 0;
+    transition: .3s;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: #ffffff50;
+    transform: translateX(5px);
+}
+
+/* Main Content */
+.main-content {
+    padding: 40px;
+}
+
+.section-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 25px rgba(220,130,165,.12);
+    border: 1px solid #f8e3eb;
+}
+
+.section-title {
+    color: #d8759c;
+    font-weight: 600;
+}
+
+.pink-line {
+    width: 55px;
+    height: 4px;
+    background: #e99fbb;
+    border-radius: 10px;
+    margin: 12px 0 25px;
+}
+
+/* Timeline */
+.timeline {
+    border-left: 3px solid #f3c2d4;
+    padding-left: 25px;
+    margin-left: 8px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -34px;
+    top: 5px;
+    width: 15px;
+    height: 15px;
+    background: #dc83a5;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #edb1c7;
+}
+
+/* Skills */
+.skill-badge {
+    display: inline-block;
+    background: #fff0f5;
+    color: #cb7094;
+    padding: 9px 18px;
+    border-radius: 30px;
+    margin: 5px;
+    font-size: 14px;
+}
+
+.progress {
+    height: 9px;
+    background: #fce6ee;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg,#efb0c8,#d8759c);
+    border-radius: 20px;
+}
+
+.contact-icon {
+    color: #d8759c;
+    width: 30px;
+}
+
+footer {
+    color: #bd8ba0;
+}
+
+/* Mobile */
+@media(max-width:768px) {
+    .sidebar {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .section-card {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+<div class="row">
+
+<!-- ================= LEFT SIDEBAR NAVBAR ================= -->
+<aside class="col-md-3 sidebar text-center">
+
+    <!-- Profile -->
+    <img src="https://placehold.co/300x300/f8dce8/bb7290?text=PROFILE"
+         class="profile-img mb-3" alt="Profile">
+
+    <h5 class="fw-bold">นางสาวพิชญาภัค</h5>
+    <h6>การสนธิ</h6>
+
+    <p class="small mt-2">MY PERSONAL RESUME</p>
+
+    <hr class="border-light">
+
+    <!-- Personal Information -->
+    <div class="text-start mt-4">
+
+        <h6 class="fw-semibold mb-3">
+            <i class="bi bi-person-heart me-2"></i>
+            PERSONAL INFO
+        </h6>
+
+        <p class="small">
+            <i class="bi bi-envelope me-2"></i>
+            your@email.com
+        </p>
+
+        <p class="small">
+            <i class="bi bi-telephone me-2"></i>
+            08X-XXX-XXXX
+        </p>
+
+        <p class="small">
+            <i class="bi bi-geo-alt me-2"></i>
+            Thailand
+        </p>
+
+        <p class="small">
+            <i class="bi bi-calendar-heart me-2"></i>
+            วันเกิด : DD/MM/YYYY
+        </p>
+
+    </div>
+
+    <hr class="border-light">
+
+    <!-- Navbar Menu -->
+    <nav class="nav flex-column text-start mt-3">
+
+        <a href="#about" class="nav-link active">
+            <i class="bi bi-house-heart me-2"></i>
+            About Me
+        </a>
+
+        <a href="#education" class="nav-link">
+            <i class="bi bi-mortarboard me-2"></i>
+            Education
+        </a>
+
+        <a href="#experience" class="nav-link">
+            <i class="bi bi-briefcase me-2"></i>
+            Experience
+        </a>
+
+        <a href="#skills" class="nav-link">
+            <i class="bi bi-stars me-2"></i>
+            Skills
+        </a>
+
+        <a href="#contact" class="nav-link">
+            <i class="bi bi-chat-heart me-2"></i>
+            Contact
+        </a>
+
+    </nav>
+
+    <!-- Social Media -->
+    <div class="mt-5">
+        <a href="#" class="text-white fs-4 me-3">
+            <i class="bi bi-facebook"></i>
+        </a>
+
+        <a href="#" class="text-white fs-4 me-3">
+            <i class="bi bi-instagram"></i>
+        </a>
+
+        <a href="#" class="text-white fs-4">
+            <i class="bi bi-github"></i>
+        </a>
+    </div>
+
+</aside>
+
+
+<!-- ================= RIGHT CONTENT ================= -->
+<main class="col-md-9 main-content">
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section-card">
+
+        <h3 class="section-title">
+            <i class="bi bi-heart-fill me-2"></i>
+            About Me
+        </h3>
+
+        <div class="pink-line"></div>
+
+        <h2 class="fw-semibold">
+            Hello! I'm
+            <span style="color:#d8759c;">
+                นางสาวพิชญาภัค การสนธิ
+            </span>
+        </h2>
+
+        <h5 class="text-muted mt-3 mb-4">
+            Welcome to My Resume
+        </h5>
+
+        <p class="text-secondary lh-lg">
+            สวัสดีค่ะ ดิฉันนางสาวพิชญาภัค การสนธิ
+            เป็นผู้ที่มีความตั้งใจในการเรียนรู้
+            มีความรับผิดชอบ และพร้อมพัฒนาความสามารถ
+            ของตนเองอยู่เสมอ มีความสนใจในการทำงาน
+            และการเรียนรู้สิ่งใหม่ ๆ
+        </p>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section id="education" class="section-card">
+
+        <h3 class="section-title">
+            <i class="bi bi-mortarboard-fill me-2"></i>
+            Education
+        </h3>
+
+        <div class="pink-line"></div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h5 class="fw-semibold">ระดับปริญญาตรี</h5>
+                <p style="color:#d8759c;">ชื่อมหาวิทยาลัย</p>
+                <p class="text-muted small">ปีการศึกษา 20XX - 20XX</p>
+                <p>สาขาวิชา ................................</p>
+            </div>
+
+            <div class="timeline-item">
+                <h5 class="fw-semibold">ระดับมัธยมศึกษา</h5>
+                <p style="color:#d8759c;">ชื่อโรงเรียน</p>
+                <p class="text-muted small">ปีการศึกษา 20XX - 20XX</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section-card">
+
+        <h3 class="section-title">
+            <i class="bi bi-briefcase-fill me-2"></i>
+            Experience
+        </h3>
+
+        <div class="pink-line"></div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h5 class="fw-semibold">ประสบการณ์การทำงาน</h5>
+                <p style="color:#d8759c;">ชื่อบริษัท / หน่วยงาน</p>
+                <p class="text-muted small">20XX - Present</p>
+
+                <ul>
+                    <li>รายละเอียดประสบการณ์การทำงาน</li>
+                    <li>หน้าที่และความรับผิดชอบ</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-card">
+
+        <h3 class="section-title">
+            <i class="bi bi-stars me-2"></i>
+            My Skills
+        </h3>
+
+        <div class="pink-line"></div>
+
+        <div class="mb-4">
+            <span class="skill-badge">HTML</span>
+            <span class="skill-badge">CSS</span>
+            <span class="skill-badge">Bootstrap 5</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">PHP</span>
+            <span class="skill-badge">MySQL</span>
+            <span class="skill-badge">Communication</span>
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-6 mb-3">
+                <div class="d-flex justify-content-between">
+                    <span>HTML / CSS</span>
+                    <span>90%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width:90%"></div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <div class="d-flex justify-content-between">
+                    <span>Bootstrap</span>
+                    <span>85%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width:85%"></div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <div class="d-flex justify-content-between">
+                    <span>JavaScript</span>
+                    <span>75%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width:75%"></div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <div class="d-flex justify-content-between">
+                    <span>PHP / MySQL</span>
+                    <span>70%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" style="width:70%"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-card">
+
+        <h3 class="section-title">
+            <i class="bi bi-chat-heart-fill me-2"></i>
+            Contact Me
+        </h3>
+
+        <div class="pink-line"></div>
+
+        <p>
+            <i class="bi bi-envelope contact-icon"></i>
+            your@email.com
+        </p>
+
+        <p>
+            <i class="bi bi-telephone contact-icon"></i>
+            08X-XXX-XXXX
+        </p>
+
+        <p>
+            <i class="bi bi-geo-alt contact-icon"></i>
+            Thailand
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="text-center py-3 small">
+        © 2026 นางสาวพิชญาภัค การสนธิ
+        <i class="bi bi-heart-fill text-danger"></i>
+        All Rights Reserved.
+    </footer>
+
+</main>
+</div>
+</div>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// Active Navbar
+document.querySelectorAll('.sidebar .nav-link').forEach(link => {
+    link.addEventListener('click', function() {
+
+        document.querySelectorAll('.sidebar .nav-link')
+            .forEach(item => item.classList.remove('active'));
+
+        this.classList.add('active');
+    });
+});
+</script>
+
+</body>
+</html>
